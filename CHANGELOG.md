@@ -1,5 +1,8 @@
 # Changelog
 
+## novelinha-presente 1.0.2 (29/11/2026)
+- Persona Pro: a cobrança arredonda para cima em cada vídeo, com mínimo de 5 s, então a cena de 10 s sai por ≈ 17 créditos (a 1.0.1 dizia ≈ 16). Os totais da Parte 1 (cerca de 150) e das seguintes (cerca de 140) não mudam: o exemplo usa o Avatar Pro.
+
 ## novelinha-presente 1.0.1 (29/11/2026)
 - Persona Pro: 1,63 crédito por segundo, cena de 10 s ≈ 16 créditos (antes dizia ≈ 17). Os totais da Parte 1 (cerca de 150) e das seguintes (cerca de 140) não mudam: o exemplo usa o Avatar Pro.
 
