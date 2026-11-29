@@ -132,7 +132,7 @@ Valores de referência em 29/11/2026. **O que vale é o número que a tela mostr
 |---|---|
 | Foto no GPT Image 2.5, em 1K | cerca de 4 créditos por foto (sem escolher o modelo e a qualidade: cerca de 18) |
 | Avatar Pro (720p) | cerca de 1,9 crédito por segundo: cena de 10 s ≈ 19 créditos |
-| Persona Pro (1080p) | cerca de 1,6 crédito por segundo: cena de 10 s ≈ 17 créditos |
+| Persona Pro (1080p) | cerca de 1,63 crédito por segundo: cena de 10 s ≈ 16 créditos |
 
 Exemplo de uma **Parte 1 de 60 segundos**, com 6 cenas de 10 s no Avatar Pro e 3 personagens:
 - fotos dos 3 personagens: cerca de 12 créditos (só na 1ª parte; nas próximas você reusa);

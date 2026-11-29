@@ -1,5 +1,8 @@
 # Changelog
 
+## novelinha-presente 1.0.1 (29/11/2026)
+- Persona Pro: 1,63 crédito por segundo, cena de 10 s ≈ 16 créditos (antes dizia ≈ 17). Os totais da Parte 1 (cerca de 150) e das seguintes (cerca de 140) não mudam: o exemplo usa o Avatar Pro.
+
 ## novelinha-presente 1.0.0 · fabrica-de-reels-presente 1.0.0 (29/11/2026)
 - **Duas skills novas, de presente**, em pastas próprias: `novelinha-presente` e `fabrica-de-reels-presente`. Usam só o GPT Image, o Avatar Pro e o Persona Pro.
 - Na novelinha de presente, toda foto sai no GPT Image 2.5 em 1K, a cerca de 4 créditos (sem escolher, o padrão custa cerca de 18). Uma Parte 1 de 1 minuto fica em torno de 150 créditos.
