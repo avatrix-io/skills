@@ -1,5 +1,11 @@
 # Changelog
 
+## novelinha-presente 1.0.0 · fabrica-de-reels-presente 1.0.0 (29/11/2026)
+- **Duas skills novas, de presente**, em pastas próprias: `novelinha-presente` e `fabrica-de-reels-presente`. Usam só o GPT Image, o Avatar Pro e o Persona Pro.
+- Na novelinha de presente, toda foto sai no GPT Image 2.5 em 1K, a cerca de 4 créditos (sem escolher, o padrão custa cerca de 18). Uma Parte 1 de 1 minuto fica em torno de 150 créditos.
+- Cada uma tem o seu `COMO-INSTALAR.md`, que não pede e-mail, e o zip na página de versões.
+- As skills `novelinha` (1.8.1) e `fabrica-de-reels` (0.5.1) não mudaram.
+
 ## fabrica-de-reels 0.5.1 · novelinha 1.8.1 (25/11/2026)
 - **O site do Claude mudou de menu.** Skills e conectores não ficam mais em Personalização: agora é clicar no seu nome > Configurações > Plugins > Adicionar > "Fazer upload de plugin" (o zip, do jeito que veio) e, pro conector, "Adicionar conector personalizado" (Nome `Avatrix`, URL do servidor MCP `https://avatrix.io/mcp`, Continuar). A internet fica em Configurações > Recursos: ligar "Criar e editar arquivos" e "Usar a internet ao criar arquivos" e, em Sites permitidos > Gerenciar, adicionar `*.avatrix.io`. Instalação, README, aviso de versão nova e ajuda dentro das skills seguem a tela nova; quem ainda vê a tela antiga recebe o caminho antigo numa linha.
 - Nada mudou no jeito de fazer reel ou novelinha.

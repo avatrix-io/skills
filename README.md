@@ -9,6 +9,11 @@ Duas skills que fazem o Claude criar vídeo com IA na sua conta da [Avatrix](htt
 | **novelinha** | Faz uma novelinha com IA: série curta vertical, em partes, com os mesmos personagens. Em português, espanhol ou inglês. | "faz uma novelinha" + o link de uma novelinha que está viralizando | A temporada de 3 a 5 partes esboçada, o roteiro pra aprovar, os personagens criados na sua conta e cada parte montada em mp4, uma de cada vez |
 | **fabrica-de-reels** | Cria um personagem 100% IA e clona reels virais pra ele. | "cria meu personagem" e depois "clona esse reel pro meu personagem" + o link do viral | O personagem pronto, o reel em mp4 com legenda, gancho e a palavra pra comentar e, se a sua conta tiver o Piloto Automático, o post agendado com a DM ligada |
 
+## Skills de presente (só com as ferramentas do presente)
+Versões mais simples, que usam só o GPT Image, o Avatar Pro e o Persona Pro. A instalação não pede e-mail.
+- **novelinha-presente**: a novelinha em partes, com as fotos no GPT Image 2.5 em 1K. [Como instalar](skills/novelinha-presente/COMO-INSTALAR.md) · [novelinha-presente.zip](https://github.com/avatrix-io/skills/releases/latest/download/novelinha-presente.zip)
+- **fabrica-de-reels-presente**: um personagem de IA postando um reel por dia. [Como instalar](skills/fabrica-de-reels-presente/COMO-INSTALAR.md) · [fabrica-de-reels-presente.zip](https://github.com/avatrix-io/skills/releases/latest/download/fabrica-de-reels-presente.zip)
+
 ## O que você precisa
 - **O Claude**: o site [claude.ai](https://claude.ai), o aplicativo no modo conversa ou o Claude Code (no terminal).
 - **Uma conta na Avatrix** com crédito.
