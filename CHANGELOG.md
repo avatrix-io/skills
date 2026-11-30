@@ -1,5 +1,9 @@
 # Changelog
 
+## novelinha 1.8.3 (29/11/2026)
+- O endereço do conector (https://avatrix.io/mcp) não vem mais colado no ponto final da frase, que fazia a página dar erro. É a mesma correção que já estava na cópia do site da Avatrix.
+- Acabamento por cima do montar.py na própria conversa, sem programa de fora.
+
 ## novelinha 1.8.2 · novelinha-presente 1.0.3 (29/11/2026)
 - Montagem sem programa de fora: a novelinha-presente junta as cenas na própria conversa (ffmpeg) ou com `join_videos` da Avatrix, que não cobra; quem tem plano pago também pode usar o Editor da Avatrix. Na novelinha, o acabamento por cima do montar.py também fica na conversa.
 

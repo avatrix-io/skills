@@ -11,7 +11,7 @@
       "name": "novelinha",
       "source": "./",
       "strict": false,
-      "version": "1.8.2",
+      "version": "1.8.3",
       "description": "Novelinha com IA na Avatrix: do link do viral até a temporada montada parte por parte, em português, espanhol ou inglês.",
       "skills": [
         "./skills/novelinha"

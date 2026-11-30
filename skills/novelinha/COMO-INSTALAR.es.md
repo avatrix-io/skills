@@ -10,7 +10,7 @@ Los nombres de los botones son los de la ayuda de Claude en español (noviembre 
 Sirve en Claude Code y en el sitio o la app de Claude. Abre Claude (en Claude Code, en la carpeta donde quieres trabajar) y pega:
 
 ```text
-Instálame la skill novelinha de Avatrix. Los pasos están en https://raw.githubusercontent.com/avatrix-io/skills/main/INSTALL.md: léelo y síguelo. En Claude Code, hazlo todo tú. En el sitio o la app de Claude, guíame en los clics, uno a la vez: descargar https://github.com/avatrix-io/skills/releases/latest/download/novelinha.zip, cargarlo en Configuración > Plugins (o Personalizar > Habilidades en la pantalla antigua) y añadir el conector de Avatrix con la URL https://avatrix.io/mcp. Al final, dime qué escribo para empezar.
+Instálame la skill novelinha de Avatrix. Los pasos están en https://raw.githubusercontent.com/avatrix-io/skills/main/INSTALL.md: léelo y síguelo. En Claude Code, hazlo todo tú. En el sitio o la app de Claude, guíame en los clics, uno a la vez: descargar https://github.com/avatrix-io/skills/releases/latest/download/novelinha.zip, cargarlo en Configuración > Plugins (o Personalizar > Habilidades en la pantalla antigua) y añadir el conector de Avatrix con la URL https://avatrix.io/mcp y, al final, dime qué escribo para empezar.
 ```
 
 Descarga, instala, conecta Avatrix y se detiene para que entres a tu cuenta (`/mcp` > avatrix). No pide contraseña. Después, en una sesión nueva, escribe "haz una novelinha".
