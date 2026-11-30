@@ -1,5 +1,8 @@
 # Changelog
 
+## novelinha 1.8.2 · novelinha-presente 1.0.3 (29/11/2026)
+- Montagem sem programa de fora: a novelinha-presente junta as cenas na própria conversa (ffmpeg) ou com `join_videos` da Avatrix, que não cobra; quem tem plano pago também pode usar o Editor da Avatrix. Na novelinha, o acabamento por cima do montar.py também fica na conversa.
+
 ## novelinha-presente 1.0.2 (29/11/2026)
 - Persona Pro: a cobrança arredonda para cima em cada vídeo, com mínimo de 5 s, então a cena de 10 s sai por ≈ 17 créditos (a 1.0.1 dizia ≈ 16). Os totais da Parte 1 (cerca de 150) e das seguintes (cerca de 140) não mudam: o exemplo usa o Avatar Pro.
 
@@ -55,7 +58,7 @@ A skill passa a seguir o método que a fábrica de novelinhas da Avatrix usa hoj
 - **Fundo de estúdio:** conferência, em cada plano, de que atrás das pessoas aparece o lugar, e não o fundo cinza liso da ficha.
 - **Persona Pro na prática:** o take volta a 24 qps, até 8 vídeos na fila (o 9º volta erro sem cobrar) e take curto cobra o mínimo.
 - **`scripts/montar.py` novo:** fim por cima da cena (`--fim continua|segue|cartela|nenhum`, `--parte`, `--idioma`), @ do perfil no canto (`--arroba`), -15 LUFS, ruído bem baixo contra buraco de silêncio, portões no fim (sai com erro se o volume ou o silêncio reprovar) e a versão limpa da parte, sem o fim, pro YouTube. Converte o take de 24 qps pelo tempo.
-- **Tudo dentro da Avatrix:** saiu o caminho econômico pelo Google Flow (e a extensão do Chrome que ele pedia) e o acabamento no CapCut. Imagem, voz, vídeo, montagem e post acontecem na Avatrix e na própria conversa.
+- **Tudo dentro da Avatrix:** imagem, voz, vídeo, montagem e post acontecem na Avatrix e na própria conversa, sem ferramenta de fora.
 - **`scripts/longo.py` e fase 8 (novo):** o longo do YouTube da série fechada, em 16:9 com a parte no meio e ela mesma desfocada dos lados, sem cartela entre as partes, 6 s finais pedindo "Comenta PARTE 2" e inscrição, capítulos prontos pra descrição, e o modelo de título, descrição e comentário fixado.
 
 ## fabrica-de-reels 0.4.0

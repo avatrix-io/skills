@@ -115,8 +115,8 @@ Se uma cena falhar, refaça só essa cena.
 
 ## Passo 7. Montar a parte
 
-Num editor de vídeo de celular, como o CapCut:
-1. Junte as cenas na ordem.
+Na própria conversa com o Claude, com ffmpeg (no site do Claude ele já vem no ambiente). Quem tem plano pago também pode usar o Editor da Avatrix.
+1. Junte as cenas na ordem. Se nenhuma cena precisar de corte, o Claude junta com `join_videos` da Avatrix, que não cobra: o custo já foi o das cenas.
 2. Corte trechos parados de mais de 1,5 segundo e qualquer fala inventada.
 3. Corte 1 segundo depois da última fala do vilão.
 4. No fim, coloque a tela "CONTINUA… / Comenta PARTE 2" (Passo 3).

@@ -68,7 +68,7 @@ Sem essa linha, o modelo põe a pessoa na cena com um rosto inventado, ou algué
 
 ## 7. Montagem
 
-`S/scripts/montar.py` junta os clipes com corte seco e um fade curtinho, deixa tudo em -15 LUFS, põe um ruído bem baixo por baixo de tudo (sem buraco de silêncio digital entre as falas), escreve o fim por cima da última cena e confere os portões (S/references/metodo-atual.md §Portões). Por cima disso (no CapCut, se o aluno quiser):
+`S/scripts/montar.py` junta os clipes com corte seco e um fade curtinho, deixa tudo em -15 LUFS, põe um ruído bem baixo por baixo de tudo (sem buraco de silêncio digital entre as falas), escreve o fim por cima da última cena e confere os portões (S/references/metodo-atual.md §Portões). Por cima disso, se o aluno quiser (na própria conversa, com ffmpeg):
 - **Fundo contínuo:** um ambiente por cenário, bem baixo (bem abaixo da fala), correndo por baixo de todos os clipes daquele lugar e atravessando as emendas. Cobre a diferença de fundo entre um clipe e outro, e o som nunca some no corte.
 - **Volume igualado fala por fala** (no ffmpeg da conversa): o ganho vale só dentro daquela fala. Confira o fim da peça: ganho que vaza pro trecho sem fala sobe o chiado do fim. O S/scripts/montar.py iguala por clipe, sem vazar.
 - **Emenda com som cruzado:** o som do fim da cena N continua meio segundo por baixo do começo da N+1 (a fala que passa do corte vai por cima do plano seguinte, como na fase 6).

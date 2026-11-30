@@ -11,7 +11,7 @@
       "name": "novelinha",
       "source": "./",
       "strict": false,
-      "version": "1.8.1",
+      "version": "1.8.2",
       "description": "Novelinha com IA na Avatrix: do link do viral até a temporada montada parte por parte, em português, espanhol ou inglês.",
       "skills": [
         "./skills/novelinha"
@@ -101,7 +101,7 @@
       "name": "novelinha-presente",
       "source": "./",
       "strict": false,
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Novelinha com IA na Avatrix, versão de presente: passo a passo da novelinha em partes só com GPT Image 2.5 em 1K, Avatar Pro e Persona Pro.",
       "skills": [
         "./skills/novelinha-presente"
