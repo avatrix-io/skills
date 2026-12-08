@@ -1,5 +1,16 @@
 # Changelog
 
+## modelar-ads 1.1.0 (08/12/2026)
+- **Só a chave da Avatrix.** A pessoa, as cenas e os b-rolls saem na sua conta da Avatrix; a skill não pede outra chave de geração. A do ElevenLabs continua opcional, só pra trocar a voz no fim.
+- Saíram a música gerada, a sincronia da boca em b-roll e a voz de outra pessoa fora da câmera. Por enquanto: a trilha é uma música que você tem direito de usar, o b-roll desse trecho é sem fala de frente, e a pergunta de quem está fora da câmera vira fala de quem aparece ou texto na tela.
+
+## modelar-ads 1.0.1 (07/12/2026)
+- **Avisa quando sai versão nova.** Uma linha no começo da conversa; pra atualizar, escreva "atualiza a modelar-ads".
+- As chaves ficam numa pasta própria do computador: atualizar não apaga.
+
+## modelar-ads 1.0.0 (07/12/2026)
+- **Skill nova.** Você manda um anúncio em vídeo que já vende e ela recria com outra pessoa, feita por IA na sua conta da Avatrix, no mesmo roteiro (ou traduzido) e com a mesma edição. Mostra o preço antes de gastar. Roda no Claude Code, no Mac, no Windows e no Linux.
+
 ## novelinha 1.8.3 (29/11/2026)
 - O endereço do conector (https://avatrix.io/mcp) não vem mais colado no ponto final da frase, que fazia a página dar erro. É a mesma correção que já estava na cópia do site da Avatrix.
 - Acabamento por cima do montar.py na própria conversa, sem programa de fora.

@@ -35,6 +35,7 @@ Você não instala skill fora do Claude, mas consegue fazer o mesmo trabalho: li
 ## 0. Qual skill e onde
 - `novelinha`: série curta com personagens de IA, em partes.
 - `fabrica-de-reels`: personagem 100% IA e reels clonados de virais.
+- `modelar-ads`: recria um anúncio que já vende com outra pessoa. Pra ela, não siga os passos abaixo: leia e siga a parte "Para o Claude" de `skills/modelar-ads/COMO-INSTALAR.md`.
 - Pasta de trabalho: a pasta aberta agora. Se ela tiver outra skill da Avatrix instalada (pasta `.claude/skills/novelinha` ou `.claude/skills/fabrica-de-reels`, ou o plugin na lista do passo 2), não ponha a segunda na mesma pasta: cada uma tem a própria trava do "sim" e as duas juntas se atrapalham. Crie uma subpasta (`minhas-novelas` ou `meus-reels`) e instale lá. Pedido das duas: uma em cada subpasta.
 
 ## 1. Baixar o repositório

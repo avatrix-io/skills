@@ -2,12 +2,13 @@
 
 **Português** · [Español](README.es.md) · [English](README.en.md)
 
-Duas skills que fazem o Claude criar vídeo com IA na sua conta da [Avatrix](https://avatrix.io), do link de um viral até o vídeo pronto pra postar. Elas mostram o preço antes e só gastam crédito depois que você responde "sim".
+Três skills que fazem o Claude criar vídeo com IA na sua conta da [Avatrix](https://avatrix.io), do link de um viral até o vídeo pronto pra postar. Elas mostram o preço antes e só gastam crédito depois que você responde "sim".
 
 | Skill | O que faz | Você digita | Você recebe |
 |---|---|---|---|
 | **novelinha** | Faz uma novelinha com IA: série curta vertical, em partes, com os mesmos personagens. Em português, espanhol ou inglês. | "faz uma novelinha" + o link de uma novelinha que está viralizando | A temporada de 3 a 5 partes esboçada, o roteiro pra aprovar, os personagens criados na sua conta e cada parte montada em mp4, uma de cada vez |
 | **fabrica-de-reels** | Cria um personagem 100% IA e clona reels virais pra ele. | "cria meu personagem" e depois "clona esse reel pro meu personagem" + o link do viral | O personagem pronto, o reel em mp4 com legenda, gancho e a palavra pra comentar e, se a sua conta tiver o Piloto Automático, o post agendado com a DM ligada |
+| **modelar-ads** | Recria um anúncio em vídeo que já vende com outra pessoa, feita por IA, no mesmo roteiro e na mesma edição. Roda no Claude Code. | "modela esse anúncio" + o vídeo do anúncio | O anúncio novo em mp4, com a pessoa, as cenas, os b-rolls e a legenda. [Como instalar](skills/modelar-ads/COMO-INSTALAR.md) |
 
 ## Skills de presente (só com as ferramentas do presente)
 Versões mais simples, que usam só o GPT Image, o Avatar Pro e o Persona Pro. A instalação não pede e-mail.
@@ -61,7 +62,7 @@ claude mcp add --transport http avatrix https://avatrix.io/mcp
 Pra fábrica de reels, troque `novelinha` por `fabrica-de-reels`. Depois, dentro do Claude Code, `/mcp` > avatrix > login, e instale o ffmpeg (`brew install ffmpeg` no Mac, `winget install ffmpeg` no Windows). Na fábrica de reels, junte também ao `.claude/settings.json` do projeto o bloco `permissions` do passo 4 do [COMO-INSTALAR.md dela](skills/fabrica-de-reels/COMO-INSTALAR.md) (o plugin não traz) e confira o `python3 --version`.
 
 ## Atualizar
-- **Claude Code (instalado pelo plugin):** quando sai versão nova, aparece uma linha no começo da sessão com o comando: `claude plugin update novelinha@avatrix-skills` (ou `fabrica-de-reels@avatrix-skills`). Depois abra o Claude Code de novo. Instalou copiando a pasta? Não aparece aviso: cole de novo a mensagem de instalação.
+- **Claude Code (instalado pelo plugin):** quando sai versão nova, aparece uma linha no começo da sessão com o comando: `claude plugin update novelinha@avatrix-skills` (ou `fabrica-de-reels@avatrix-skills`, ou `modelar-ads@avatrix-skills`). Depois abra o Claude Code de novo. Instalou copiando a pasta? Não aparece aviso: cole de novo a mensagem de instalação.
 - **Site do Claude:** a skill avisa no começo da conversa, quando a conversa tem acesso à web. Pra atualizar, baixe o zip de novo (links acima) e suba no lugar do antigo em Configurações > Plugins > Adicionar > Fazer upload de plugin.
 
 ## Perguntas comuns

@@ -5,7 +5,7 @@
     "name": "Avatrix",
     "url": "https://avatrix.io"
   },
-  "description": "Skills da Avatrix para o Claude: novelinha e fábrica de reels.",
+  "description": "Skills da Avatrix para o Claude: novelinha, fábrica de reels e modelar ads.",
   "plugins": [
     {
       "name": "novelinha",
@@ -91,6 +91,30 @@
               {
                 "type": "command",
                 "command": "bash \"${CLAUDE_PLUGIN_ROOT}\"/skills/fabrica-de-reels/scripts/trava-sim.sh"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "modelar-ads",
+      "source": "./",
+      "strict": false,
+      "version": "1.1.0",
+      "description": "Modela um anúncio em vídeo que já vende: recria com outra pessoa feita por IA na Avatrix, no mesmo roteiro e na mesma edição.",
+      "skills": [
+        "./skills/modelar-ads"
+      ],
+      "hooks": {
+        "SessionStart": [
+          {
+            "matcher": "startup",
+            "hooks": [
+              {
+                "type": "command",
+                "command": "bash \"${CLAUDE_PLUGIN_ROOT}\"/hooks/aviso-de-versao.sh modelar-ads",
+                "timeout": 3
               }
             ]
           }
